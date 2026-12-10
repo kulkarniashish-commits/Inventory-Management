@@ -1,6 +1,6 @@
 # Inventory-Management System 
 Inventory Management System using Java Collections API
-# Inventory Management System Using Java Collections
+
 
 ## Project Description
 This project is a Java-based Inventory Management System
