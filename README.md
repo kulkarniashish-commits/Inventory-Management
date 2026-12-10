@@ -1,4 +1,4 @@
-# Inventory-Mangement-
+# Inventory-Management System 
 Inventory Management System using Java Collections API
 # Inventory Management System Using Java Collections
 
